@@ -73,6 +73,14 @@ public class Barco {
     }
 
     public boolean estaEn(int fila, int columna) {
-        return this.fila == fila && this.columna == columna;
+        if (esVertical){
+            return (this.fila <= fila && this.fila + longitud >= fila) && this.columna == columna;
+        }else {
+            return this.fila == fila && (this.columna <= columna && this.columna >= columna);
+        }
+    }
+
+    public void tocado(int numBarco, String nombreJugador){
+
     }
 }
